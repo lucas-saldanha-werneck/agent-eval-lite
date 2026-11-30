@@ -10,7 +10,7 @@ I wrote it after reading a job post that said every agent ships with evals behin
 
 ```
 node src/cli.mjs examples/suite.json examples/transcripts.json
-node --test tests/
+node --test tests/*.test.mjs
 ```
 
 ## Checks
