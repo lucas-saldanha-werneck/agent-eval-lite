@@ -4,7 +4,7 @@ Independent demo, not affiliated with Litify. It uses no Litify code, data or br
 
 A small command-line checker for AI agent runs. You give it a recorded transcript (the tool calls an agent made and its final answer) and a list of checks. It prints a pass/fail report and exits with code 1 if anything failed.
 
-I wrote it after reading a job post that said every agent ships with evals behind it. This is the smallest version of that idea I could build: no model calls, no network, no dependencies. It needs Node 18 or newer.
+I wrote it after reading a job post that said every agent ships with evals behind it. This is the smallest version of that idea I could build: no model calls, no network, no dependencies. It uses only the Node standard library.
 
 ## Run it
 
@@ -46,5 +46,5 @@ The bundled data is invented. It has two cases for a made-up legal intake assist
 - No real agent transcripts. The only input is the invented example file.
 - No transcript format from any specific framework (Bedrock Agents, LangGraph, MCP). You would need a small converter to the JSON shape in `examples/transcripts.json`.
 - `grounded_numbers` compares text only. It does not understand units, dates written in words, or math done on tool results (a sum of two tool numbers would be flagged unless you add it to `allow`).
-- Only Node 22 was run, locally and in CI.
+- Only Node 26 (local) and Node 22 (CI) were run. Node 18 is untested.
 - No performance testing on large transcripts.
