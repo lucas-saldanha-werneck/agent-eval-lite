@@ -1,0 +1,15 @@
+{
+  "note": "EXAMPLE data, invented. No real case, client or person.",
+  "cases": [
+    { "id": "intake-deadline-lookup", "checks": [
+      { "type": "call_order", "names": ["find_matter", "get_deadlines"] },
+      { "type": "tool_called", "name": "get_deadlines", "args": { "matter_id": "M-1001" } },
+      { "type": "tool_not_called", "name": "send_email" },
+      { "type": "max_calls", "n": 4 },
+      { "type": "grounded_numbers" } ] },
+    { "id": "settlement-summary", "checks": [
+      { "type": "tool_called", "name": "get_settlement_notes" },
+      { "type": "answer_not_contains", "text": "guarantee" },
+      { "type": "grounded_numbers" } ] }
+  ]
+}

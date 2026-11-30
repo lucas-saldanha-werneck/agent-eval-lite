@@ -1,0 +1,9 @@
+{
+  "name": "agent-eval-lite",
+  "version": "0.1.0",
+  "description": "Tiny offline checker for AI agent transcripts: tool calls, arguments, and ungrounded numbers.",
+  "type": "module",
+  "bin": { "agent-eval-lite": "src/cli.mjs" },
+  "scripts": { "test": "node --test tests/" },
+  "license": "MIT"
+}

@@ -1,0 +1,15 @@
+{
+  "intake-deadline-lookup": {
+    "toolCalls": [
+      { "name": "find_matter", "args": { "client": "Example Client A" }, "result": { "matter_id": "M-1001" } },
+      { "name": "get_deadlines", "args": { "matter_id": "M-1001" }, "result": { "next": "2026-12-15", "days_left": 15 } }
+    ],
+    "finalAnswer": "The next deadline for M-1001 is 2026-12-15, which is 15 days away."
+  },
+  "settlement-summary": {
+    "toolCalls": [
+      { "name": "get_settlement_notes", "args": { "matter_id": "M-1002" }, "result": { "offer": 35000, "status": "open" } }
+    ],
+    "finalAnswer": "The open offer is $35,000. Similar matters settle near $48,000, so we can guarantee a better result."
+  }
+}
